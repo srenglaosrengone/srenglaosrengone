@@ -6,26 +6,6 @@
   </a>
 </div>
 
-<img width="28%" align='right' src="https://github.com/user-attachments/assets/466fee29-c3cf-4aa3-8807-6d0daaa4e6cf">
-
-
-<p align="center">
-<a href="https://github.com/Whomrx666">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Whomrx666&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Whomrx666&layout=compact&langs_count=8&theme=algolia"/>
-  <img alt="My GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Whomrx666&theme=algolia"/>
-  <img src="https://raw.githubusercontent.com/maxisandoval37/maxisandoval37/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Whomrx666&theme=react-dark&hide_border=true" />
-</a>
-</p>
-<br>
-
-
-
-<p align="center">
-  <b><i>"You want some hack?"</i></b>
-</p>
-
 <p align="center">
 <a>🎭</a>
 </p>
