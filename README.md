@@ -9,54 +9,6 @@
 <img width="28%" align='right' src="https://github.com/user-attachments/assets/466fee29-c3cf-4aa3-8807-6d0daaa4e6cf">
 
 
-<h2 align="left">
-  Helo Ker
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"/>
-</h2>
-
-I'm **[Mr.X](https://wa.me/6285926601133?text=Helo%20My%20lord%20Mr.X)**, I am **Blackhat Hacker** or a **Cyber Security**. <br>
-**Anonymous** WE ARE ANONYMOUS, WE ARE LEGION, WE DO NOT FORGIVE, WE DO NOT FORGET, EXPECT US.
-
-
-<details>
-  <summary>More about me</summary>
-
-- **Name**: Mr.X
-- **From**: Indonesian
-- **Blackhat Hacker** | **Cyber Security** | **Bug Hunter**|**Web Developer**
-- i have experience in cracking,web development,hacking,bug Hunting,forensics,Social engineering,spy agent.
-- **I am a hacker**
-- Improving knowledge in **Website Vulnerabilities**
-- I’m currently learning **everything** 
-- Reach me out at **whomrx666@gmail.com**
-
-</details>
-<br>
-
----
-
-<h2 id="present_status"> My purpose </h2>
-
-<img width="25%" align='right' src="https://github.com/user-attachments/assets/9c826dd0-fd72-49ba-af60-e79f64344f59">
-
-⚡ Anti-cyber surveillance  
-⚡ Anti-cyber censorship  
-⚡ Internet activism  
-⚡ Internet vigilantism  
-
-`My Goal:` Journey to Great Blackhat Hacker 🌐.
-
----
-
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+🫵🏻;IM+Mr.X+Aka+Whomrx....;Nice+to+meet+you!&center=true&size=30">
-  </a>
-</h1>
-<br>
-
-### 📊 &nbsp;GitHub Analytics 
-
 <p align="center">
 <a href="https://github.com/Whomrx666">
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Whomrx666&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
@@ -67,16 +19,6 @@ I'm **[Mr.X](https://wa.me/6285926601133?text=Helo%20My%20lord%20Mr.X)**, I am *
 </a>
 </p>
 <br>
-
-<h2 id="donate" align="">Donate 💸 Support</h2>
-
-<details>
-<summary>Click here☝🏻</summary>
-
-<p align="center"><a href="https://saweria.co/whomrx"><img  src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"/></a></p>
-
-</details>
-
 
 
 
